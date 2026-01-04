@@ -1,0 +1,308 @@
+:root {
+  --main-color: #ff550a;
+}
+body {
+  background-color: #fffbea;
+}
+img {
+  width: 100%;
+  height: 100%;
+}
+ul li {
+  list-style: none;
+}
+.logo-circle {
+  color: white;
+  background-color: var(--main-color);
+  padding: 14px;
+}
+.logo-caption h4 {
+  font-size: 24px;
+  font-weight: 700;
+}
+.logo-caption p {
+  font-size: 14px;
+  font-weight: 400;
+}
+a {
+  cursor: pointer;
+}
+.nav-link i {
+  font-size: 20px;
+  color: gray;
+}
+.img-container {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+.img-container img {
+  border: 2px solid var(--main-color);
+}
+.nav-link:hover i.nav {
+  color: var(--main-color);
+}
+.colored {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-weight: 600;
+  margin-right: 10px;
+  font-size: 12px;
+}
+.level {
+  background-color: #d4edda;
+  color: #155724;
+}
+.country {
+  background-color: #cce5ff;
+  color: #004085;
+}
+.main-caption h1 {
+  font-size: 36px;
+  font-weight: 700;
+}
+.main-caption p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #586271;
+}
+.main-icons span {
+  color: #586271;
+  padding: 15px;
+  background-color: #ffedd4;
+  border-radius: 15px;
+  cursor: pointer;
+}
+.main-icons span:hover {
+  background-color: #ffd6a7;
+}
+.main-icons i {
+  font-size: 16px;
+  color: var(--main-color);
+}
+.tabs ul {
+  border-bottom: 1px solid #e1e4e8;
+}
+.tabs ul li {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  color: #6a7282;
+}
+.tab-content {
+  height: 400px;
+  overflow: auto;
+  margin-bottom: 20px;
+}
+.tabs ul li a:hover {
+  color: #364153;
+}
+.tabs ul li a:hover i {
+  color: #364153;
+}
+.tabs ul li {
+  z-index: 10;
+}
+.tabs ul li a:focus {
+  color: var(--main-color);
+  border-bottom: 3px solid var(--main-color);
+}
+.tabs ul {
+  position: relative;
+  border-bottom: 1px solid #e1e4e8;
+}
+
+.tabs ul li {
+  position: relative;
+  padding: 12px 0;
+}
+
+.tabs ul li a {
+  position: relative;
+  padding: 0 12px 12px;
+  font-weight: 600;
+  color: #6a7282;
+}
+
+.tabs ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 0%;
+  height: 3px;
+  background-color: var(--main-color);
+  transition: width 0.3s ease;
+}
+
+.tabs ul li a.active {
+  color: var(--main-color);
+}
+
+.tabs ul li a.active::after {
+  width: 100%;
+}
+
+.tabs ul li.active a i {
+  color: var(--main-color);
+}
+.tabs ul li a:focus i {
+  color: var(--main-color);
+}
+#ingredients {
+  background-color: #fffaeb;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 0 20px;
+}
+.in-number {
+  display: inline-block;
+  background-color: var(--main-color);
+  color: white;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  line-height: 30px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+.in-detalis {
+  font-size: 16px;
+  font-weight: 400;
+  color: #6a7282;
+}
+.instructions-number {
+  background-color: var(--main-color);
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  line-height: 50px;
+  margin-right: 15px;
+}
+.instructions-detalis {
+  font-size: 18px;
+  font-weight: 400;
+  color: #6a7282;
+}
+.s-color {
+  background-color: #f9fafb;
+}
+.r-color {
+  background-color: #ffedd4;
+}
+.r-color i {
+  color: var(--main-color);
+}
+.N-nutrition {
+  font-size: 16px;
+  font-weight: 600;
+}
+.w-nutrition {
+  width: 90%;
+}
+.kcal {
+  font-size: 20px;
+  font-weight: 700;
+}
+.b-color {
+  background-color: #dbeafe;
+}
+.b-color i {
+  color: #155dfc;
+}
+.y-color {
+  background-color: #fef9c2;
+}
+.y-color i {
+  color: #d08700;
+}
+.db-color {
+  background-color: #ffe2e2;
+}
+.db-color i {
+  color: red;
+}
+.g-color {
+  background-color: #dbfce7;
+}
+.g-color i {
+  color: #00a63e;
+}
+.p-color {
+  background-color: #fce7f3;
+}
+.p-color i {
+  color: #e60076;
+}
+.Chef {
+  background-color: #fffbeb;
+  border-left: 5px solid #ffb900;
+  line-height: 50%;
+}
+.Chef span {
+  background-color: #e17100;
+  padding: 4px;
+}
+.Chef span i {
+  font-size: 10px;
+  color: #fffbeb;
+}
+.Chef p {
+  font-size: 16px;
+  font-weight: 400;
+}
+.line {
+  height: 6px;
+  border-top: 1px solid;
+  color: #f0f2f4;
+}
+.s-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: var(--main-color);
+}
+.photo {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.gold {
+  color: gold;
+}
+.rate span {
+  font-size: 14px;
+}
+.rate p {
+  font-size: 14px;
+}
+.details {
+  width: 95%;
+  margin: 20px auto;
+}
+.clock i {
+  color: var(--main-color);
+  font-size: 24px;
+}
+.prep {
+  margin-bottom: 0;
+  color: #79808f;
+  font-size: 14px;
+  font-weight: 400;
+}
+.time {
+  font-size: 16px;
+  font-weight: 700;
+}
+.burner {
+  color: #fb2c36;
+  font-size: 24px;
+}
+.users {
+  color: #2b7fff;
+  font-size: 24px;
+}
